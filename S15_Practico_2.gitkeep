@@ -1,0 +1,15 @@
+/Sistema_Registro_Usuarios  
+│
+├── README.md             
+├── requerimientos/
+│   ├── DRS_v1.docx        
+│   └── DRS_v2.docx        
+├── pruebas/
+│   └── PlanPruebas.docx
+├── mantenimiento/
+│   └── Propuesta_Mantenimiento.md
+├── investigacion/
+│   └── Uso_de_Markdown.md
+└── evidencias/
+    └── (Aquí guardarás tus capturas de pantalla, pero no necesitas subirlas al repo
+         a menos que quieras. Son para tu informe final.)
